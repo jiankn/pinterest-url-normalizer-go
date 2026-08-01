@@ -1,0 +1,4 @@
+/pinterest-url-normalizer
+/pinterest-url-normalizer.exe
+*.test
+coverage.out
