@@ -2,14 +2,16 @@
 
 Parse, classify, and normalize Pinterest URLs in Go without making network requests.
 
-[SavePinner](https://savepinner.com/pinterest-downloader/) · [Go documentation](https://pkg.go.dev/github.com/jiankn/pinterest-url-normalizer-go) · [npm](https://www.npmjs.com/package/pinterest-url-normalizer) · [PyPI](https://pypi.org/project/pinterest-url-normalizer/) · [crates.io](https://crates.io/crates/pinterest-url-normalizer) · [Packagist](https://packagist.org/packages/savepinner/pinterest-url-normalizer)
+[Go documentation](https://pkg.go.dev/github.com/jiankn/pinterest-url-normalizer-go) · [npm](https://www.npmjs.com/package/pinterest-url-normalizer) · [PyPI](https://pypi.org/project/pinterest-url-normalizer/) · [crates.io](https://crates.io/crates/pinterest-url-normalizer) · [Packagist](https://packagist.org/packages/savepinner/pinterest-url-normalizer)
+
+After validating a public Pin URL, continue with the [Pinterest image downloader](https://savepinner.com) when you need the media versions Pinterest exposes for that Pin.
 
 The package recognizes Pin, `pin.it`, profile, board, and Ideas URLs across Pinterest country domains. It uses an exact host allow list, rejects HTTP URLs and lookalike domains, and removes query parameters and fragments from normalized output.
 
 ## Install
 
 ```bash
-go get github.com/jiankn/pinterest-url-normalizer-go@v0.1.0
+go get github.com/jiankn/pinterest-url-normalizer-go@v0.1.1
 ```
 
 ## Library

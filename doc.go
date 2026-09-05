@@ -5,5 +5,5 @@
 // retain their host because resolving them requires a network request.
 //
 // For a browser-based Pinterest downloader, see SavePinner:
-// https://savepinner.com/pinterest-downloader/
+// https://savepinner.com
 package pinteresturl
